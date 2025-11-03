@@ -1,0 +1,5 @@
+{
+  "name": "EventHive - Event Management & Ticketing",
+  "description": "A comprehensive platform for event management and ticketing, supporting Admin, Event Organizer, and User roles. Organizers can create and manage events, Admins approve and oversee the platform, and Users can browse and purchase tickets for live events.",
+  "requestFramePermissions": []
+}
